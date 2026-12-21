@@ -396,7 +396,7 @@ Encoder;Production;MLX90382LLW-ABA-100;-40 to 150;10;excluding output I/F;3.3|5;
 Encoder;Production;MLX90382LLW-ABA-600;-40 to 150;11;excluding output I/F;3.3|5;;Hall;On-axis;Angle;dZ;dZ: differential measurement;4 kA/m, 5mT;QFN-24;;PWM|SPI|SSI|ABI|UVW;;10 to 128 (mT/mm);-3000 to 0;;SIL-2;16/17-pts fixed PWL;;https://www.melexis.com/MLX90382;https://media.melexis.com/-/media/files/documents/datasheets/MLX90382-datasheet-melexis.pdf
 Encoder;Production;MLX90382LLW-BAA-000;-40 to 150;10;excluding output I/F;3.3|5;;Hall;On-axis|Off-axis;Angle;;;;QFN-24;;;;;;;;;;;
 Encoder;Production;MLX90382LLW-BAA-100;-40 to 150;10;excluding output I/F;3.3|5;;Hall;On-axis|Off-axis;Angle;;;;QFN-24;;;;;;;;;;;
-Encoder;Production;MLX90382LLW-BAA-600;-40 to 150;11;excluding output I/F;3.3|5;;Hall;On-axis;Angle;;;;QFN-24;;;;;;;;;;;
+Encoder;Production;MLX90382LLW-BAA-600;-40 to 150;11;excluding output I/F;3.3|5;;Hall;On-axis;Angle;dZ;;;QFN-24;;;;;;;;;;;
 Encoder;Production;MLX90382LGO-BAA-000;-40 to 150;10;excluding output I/F;3.3|5;;Hall;On-axis|Off-axis;Angle;;;;TSSOP-16 (EP);;;;;;;;;;;
 Encoder;Production;MLX90382LGO-BAA-100;-40 to 150;10;excluding output I/F;3.3|5;;Hall;On-axis|Off-axis;Angle;;;;TSSOP-16 (EP);;;;;;;;;;;
 Encoder;Production;MLX90382LGO-BAA-602;-40 to 150;11;excluding output I/F;3.3|5;;Hall;On-axis;Angle;;;;TSSOP-16;;;;;;;;;;;
