@@ -397,7 +397,7 @@ Encoder;Production;MLX90382LLW-ABA-600;-40 to 150;11;excluding output I/F;3.3|5;
 Encoder;Production;MLX90382LLW-BAA-000;-40 to 150;;;;;;;;;;;QFN-24;;;;;;;;;;;
 Encoder;Production;MLX90382LLW-BAA-100;-40 to 150;;;;;;;;;;;QFN-24;;;;;;;;;;;
 Encoder;Production;MLX90382LLW-BAA-600;-40 to 150;;;;;;;;;;;QFN-24;;;;;;;;;;;
-Encoder;Production;MLX90382LGO-BAA-000;-40 to 150;;;;;;;;;;;TSSOP-16EP;;;;;;;;;;;
+Encoder;Production;MLX90382LGO-BAA-000;-40 to 150;;;;;;;;;;;TSSOP-16 (EP);;;;;;;;;;;
 Encoder;Production;MLX90382LGO-BAA-100;-40 to 150;;;;;;;;;;;TSSOP-16;;;;;;;;;;;
 Encoder;Production;MLX90382LGO-BAA-600;-40 to 150;;;;;;;;;;;TSSOP-16;;;;;;;;;;;
 Encoder;Production;MLX90384SGO-0AA-001;-20 to 85;20;the supply current is for the MLX90384 sensor chip without the additional microcontroller required for the encoder system, Dual die;3.3;;Hall;Off-axis;Angle;XZ;;;TSSOP-16;;SPI|SSI;;10 to 70 (mT);-2000;;;Magnet 001 consisting of a magnet ring set;;https://www.melexis.com/MLX90384;https://media.melexis.com/-/media/files/documents/datasheets/MLX90384-datasheet-melexis.pdf
